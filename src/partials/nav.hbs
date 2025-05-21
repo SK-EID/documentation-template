@@ -1,4 +1,7 @@
-<div class="nav-container"{{#if page.component}} data-component="{{page.component.name}}" data-version="{{page.version}}"{{/if}}>
+{{#if (eq page.attributes.ui 'api')}}
+{{> nav-back}}
+{{/if}}
+<div class="nav-container{{#if (eq page.attributes.ui 'api')}} hide-nav-on-desktop{{/if}}"{{#if page.component}} data-component="{{page.component.name}}" data-version="{{page.version}}"{{/if}}>
   <aside class="nav">
     <div class="panels">
 {{> nav-menu}}

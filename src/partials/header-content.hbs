@@ -1,7 +1,14 @@
 <header class="header">
   <nav class="navbar">
     <div class="navbar-brand">
-      <a class="navbar-item" href="{{{or site.url siteRootPath}}}">{{site.title}}</a>
+      <a class="navbar-item" href="{{{or site.url siteRootPath}}}">
+        <img src="{{{uiRootPath}}}/img/sk-id-solutions.svg" class="logo" />
+      </a>
+      <span class="separator"></span>
+      <span class="title">{{site.title}}</span>
+    </div>
+
+    <div class="navbar-right">
       {{#if env.SITE_SEARCH_PROVIDER}}
       <div class="navbar-item search hide-for-print">
         <div id="search-field" class="field">
@@ -9,12 +16,17 @@
         </div>
       </div>
       {{/if}}
+      {{> nav-toggle}}
+    </div>
+
+  {{!--
       <button class="navbar-burger" aria-controls="topbar-nav" aria-expanded="false" aria-label="Toggle main menu">
         <span></span>
         <span></span>
         <span></span>
       </button>
     </div>
+
     <div id="topbar-nav" class="navbar-menu">
       <div class="navbar-end">
         <a class="navbar-item" href="#">Home</a>
@@ -41,5 +53,6 @@
         </div>
       </div>
     </div>
+    --}}
   </nav>
 </header>
