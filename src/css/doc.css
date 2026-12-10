@@ -160,7 +160,7 @@
 }
 
 .doc .paragraph.lead > p {
-  font-size: calc(18 / var(--rem-base) * 1rem);
+  font-size: calc(19.5 / var(--rem-base) * 1rem);
 }
 
 .doc .right {
@@ -172,11 +172,11 @@
 }
 
 .doc .float-gap.right {
-  margin: 0 1rem 1rem 0;
+  margin: 0 0 1rem 1rem;
 }
 
 .doc .float-gap.left {
-  margin: 0 0 1rem 1rem;
+  margin: 0 1rem 1rem 0;
 }
 
 .doc .float-group::after {
@@ -620,15 +620,14 @@
 }
 
 .doc ul.checklist {
-  padding-left: 1.75rem;
+  padding-left: 1rem;
 }
 
 .doc ul.checklist p > i.fa-check-square-o:first-child,
 .doc ul.checklist p > i.fa-square-o:first-child {
   display: inline-flex;
   justify-content: center;
-  width: 1.25rem;
-  margin-left: -1.25rem;
+  width: 1em;
 }
 
 .doc ul.checklist i.fa-check-square-o::before {
